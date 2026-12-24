@@ -15,24 +15,24 @@ I'm a backend engineer and tech team lead in Cairo. By day I build billing, paym
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>why</h3>
-<p><code>Python</code> <code>CLI</code> · private for now</p>
+<h3><a href="https://github.com/mas7/why">why</a></h3>
+<p><code>Python</code> <code>CLI</code> · public</p>
 <p>Git shows what changed. <code>why</code> records the reason an AI agent changed it, then shows that reason to the next agent that touches the same lines.</p>
 <p><b>98 tests, no outside dependencies</b></p>
 </td>
 <td width="50%" valign="top">
-<h3>CodeDB</h3>
-<p><code>Rust</code> · private for now</p>
+<h3><a href="https://github.com/mas7/codedb">CodeDB</a></h3>
+<p><code>Rust</code> · public</p>
 <p>Finds the code an AI agent needs for a change. Tested on real commits from 10 open-source Rust projects.</p>
 <p><b>Median 3.2x the file recall of grep, with fewer tokens</b></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>Lini</h3>
-<p><code>Rust</code> · private for now</p>
+<h3><a href="https://github.com/mas7/lini">Lini</a></h3>
+<p><code>Rust</code> · public</p>
 <p>A GPU-rendered code editor for macOS, with multi-cursor editing, syntax highlighting and project-wide search.</p>
-<p><b>11 crates, 1,000+ tests</b></p>
+<p><b>11 crates, 1,300+ tests</b></p>
 </td>
 <td width="50%" valign="top">
 <h3>PayToSocial</h3>
