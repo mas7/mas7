@@ -35,8 +35,8 @@ I'm a backend engineer and tech team lead in Cairo. By day I build billing, paym
 <p><b>11 crates, 1,300+ tests</b></p>
 </td>
 <td width="50%" valign="top">
-<h3>PayToSocial</h3>
-<p><code>Laravel</code> <code>Next.js</code> · private, pre-launch</p>
+<h3><a href="https://github.com/mas7/paytosocial-app">PayToSocial</a></h3>
+<p><code>Laravel</code> <code>Next.js</code> · public, pre-launch</p>
 <p>Schedules posts across 8 social networks, with Stripe subscriptions, a public API and protection against posting twice.</p>
 <p><b>1,100+ backend tests</b></p>
 </td>
